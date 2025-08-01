@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>add-student</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<style>
+	/* Form container */
+	#add-form {
+	 
+
+	  background: #fff;
+	  padding: 1rem 1rem;
+	  width: 90%;
+	  max-width: 900px;
+	  margin: 5% auto;
+	  border-radius: 10px;
+	  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+	}
+	* {
+	  box-sizing: border-box;
+	}
+	h1 {
+	  text-align: center; /* Horizontal centering */ 
+	}
+
+
+	/* Heading gradient */
+	.styled-h1 {
+	  background-image: linear-gradient(90deg, rgb(255, 255, 255), rgb(255, 255, 255));
+	  color: transparent;
+	  
+	  -webkit-background-clip: text;
+	          background-clip: text;
+	}
+
+	/* Input underline style */
+	#add-form input[type="text"] {
+	  width: 100%;
+	  border: none;
+	  border-bottom: 1px solid #aaa;
+	  padding: 0.5rem 0;
+	  margin-bottom: 1.2rem;
+	  font-size: 1rem;
+	  transition: border-color 0.3s;
+	  
+	}
+	#add-form input[type="text"]:focus {
+	  border-bottom-color: #007bff;
+	  outline: none;
+	  
+	}
+	/* Form container with rounded border, shadow, and border animation */
+	#add-form {
+	  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKNyWEqUF44gq62jBehTnDmvKUB0LLLrif_w&s');
+	  background-repeat: no-repeat;
+	  background-position: center;
+	  background-size: cover;
+	  padding: 2rem;
+	  width: 90%;
+	  max-width: 400px;
+	  margin: 2rem auto;
+	  
+	  border: 2px solid transparent;
+	  border-radius: 16px;
+	  border-color: rgb(255, 0, 128);
+	  box-shadow: 0 4px 12px rgb(255, 0, 128);
+	  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+	}
+
+	/* Hover gives form a colored border and subtle lift */
+	#add-form:hover {
+	  border-color: rgb(0, 255, 255);
+	  box-shadow: 0 8px 24px rgb(128, 255, 255);
+	  transform: translateY(-4px);
+	}
+	/* Box-style inputs */
+	#add-form input[type="text"] {
+	  width: 100%;
+	  padding: 0.75rem 1rem;
+	  margin-bottom: 1rem;
+	  border: 1px solid #ccc;
+	  border-radius: 8px;
+	  background-color: #fefefe;
+	  font-size: 1rem;
+	  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+	}
+	body{
+		background-image: url('https://png.pngtree.com/background/20250104/original/pngtree-cartoon-library-interior-with-bookshelves-and-open-book-on-table-picture-image_15776753.jpg');
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+	}
+
+	/* Input hover and focus effects */
+	#add-form input[type="text"]:hover {
+	  border-color: rgb(128, 0, 128);
+	}
+
+	#add-form input[type="text"]:focus {
+	  border-color: rgb(192, 192, 192);
+	  box-shadow: 0 0 0 3px rgb(255, 0, 128);
+	  outline: none;
+	}
+
+	/* Remove placeholder border effect—handled by normal styles */
+	#add-form input[type="text"]::placeholder {
+	  color: #aaa;
+	  opacity: 1;
+	}
+
+
+
+	/* Submit button interaction */
+	button{
+	  width: 100%;
+	  padding: 0.75rem;
+	  font-size: 1.1rem;
+	  background: rgb(0, 255, 255);
+	  color: #fff;
+	  border: none;
+	  border-radius: 4px;
+	  cursor: pointer;
+	  transition: background 0.3s, transform 0.1s;
+	}
+	button:hover {
+	  background: rgb(255, 0, 128);
+	  transform: translateY(-2px);
+	}
+
+	</style>
+	
+	<body>
+		<nav>
+		    <a href="index.html">Home</a>
+		    <a href="addbook.html">Add Book</a>
+		    <a href="viewallbooks.html">View All</a>
+		    <a href="viewbookbyid.html">View By ID</a>
+		    <a href="update.html">Update</a>
+		    <a href="delete.html">Delete</a>
+		  </nav>
+		
+		
+		  <form id="add-form">
+		    <input type="text" id="title" placeholder="enter title" name="title" />
+		    <input type="text" id="author" placeholder="enter author" name="author" />
+		    <input type="text" id="category" placeholder="enter category" name="category" />
+		    <input type="text" id="available" placeholder="enter available" name="available" />
+		    <button type="button" id="addBook">Add Book</button>
+		  </form>
+
+		
+		<script src="js/add.js"></script>
+	</body>
+</html>

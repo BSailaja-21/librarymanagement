@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delete Data</title>
+  <link rel="stylesheet" href="css/delete.css">
+</head>
+<style>
+	/* Reset & base styles */
+	* {
+	  box-sizing: border-box;
+	  margin: 0;
+	  padding: 0;
+	  font-family: Arial, sans-serif;
+	}
+
+	/* Center container vertically and horizontally */
+	body {
+	  background-color: #f5f6fa;
+	  display: flex;
+	  justify-content: center;
+	  align-items: center;
+	  min-height: 100vh;
+	  padding: 20px;
+	}
+
+	/* Vertical layout and container styling */
+	.container {
+	  display: flex;
+	  flex-direction: column;
+	  align-items: center;
+	  background: #fff;
+	  padding: 30px;
+	  border-radius: 10px;
+	  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+	  width: 100%;
+	  max-width: 400px;
+	}
+
+	/* Page heading */
+	.container h1 {
+	  font-size: 1.8rem;
+	  color: #333;
+	  margin-bottom: 20px;
+	}
+
+	/* Uniform input styling */
+	.container input[type="number"] {
+	  width: 100%;
+	  padding: 12px;
+	  margin-bottom: 15px;
+	  font-size: 1rem;
+	  border: 1px solid #ccc;
+	  border-radius: 6px;
+	  transition: border-color 0.3s ease;
+	}
+
+	.container input[type="number"]:focus {
+	  outline: none;
+	  border-color: #dc3545;
+	}
+
+	/* Styled delete button */
+	.container button {
+	  width: 100%;
+	  padding: 14px;
+	  font-size: 1.1rem;
+	  font-weight: bold;
+	  color: #fff;
+	  background-color: #dc3545;
+	  border: none;
+	  border-radius: 6px;
+	  cursor: pointer;
+	  transition: background-color 0.3s ease;
+	}
+
+	.container button:hover {
+	  background-color: #c82333;
+	}
+
+</style>
+<body>
+  <div class="container">
+    <h1>Delete Data</h1>
+    <input type="number" id="delete-id" placeholder="Enter Book ID to Delete">
+    <button onclick="deleteBook()">Delete Book</button>
+  </div>
+  <script src="js/delete.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>View Book By Id</title>
+  <style>  /* Normalize and base styles */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #f5f6fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+
+  h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+  }
+
+  #search-id {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  #search-id:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  /* RESULT CARD STYLES */
+  #result {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto 0;
+  }
+
+  /* Styled card container for injected result */
+  #result .card {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+
+  #result .card:hover {
+    background: rgb(255, 0, 128);
+    transform: translateY(-3px);
+  }
+
+  #result .card h2 {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    text-transform: capitalize;
+  }
+
+  #result .card p {
+    margin: 6px 0;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  #result .card span.label {
+    color: #00d1ff;
+    font-weight: bold;
+  }
+  /* Style for the container and form fieldset */
+  .container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Input and button styling already exists */
+
+  /* Result wrapper below the button */
+  #result {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  /* Styling for the dynamic card inside #result */
+  #result .card {
+    background: rgb(0, 255, 64);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    color: #333;
+	box-shadow: 0 6px 14px rgb(255, 0, 128);
+    transition: box-shadow 0.3s ease;
+  }
+
+  #result .card:hover {
+    box-shadow: 0 6px 14px rgb(0, 255, 255);
+  }
+
+  /* Title and text alignment inside the card */
+  #result .card h2 {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    text-align: left;
+    text-transform: capitalize;
+  }
+
+  #result .card p {
+    margin: 6px 0;
+    text-align: left;
+  }
+
+  /* Accent styling for field labels */
+  #result .card span.label {
+    font-weight: bold;
+    color: #007bff;
+  }
+
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>View Book By BookId</h1>
+    <input type="number" id="search-id" placeholder="Enter book ID" />
+    <button id="findBtn">Find</button>
+    <div id="result">
+		<div class="card">
+		  <h2>Book Title</h2>
+		  <p><span class="label">Author:</span> Author Name</p>
+		  <p><span class="label">Category:</span> Category Value</p>
+		  <p><span class="label">Available:</span> true</p>
+   </div>
+
+	</div>
+  </div>
+  <script src="js/view-byid.js"></script>
+</body>
+</html>

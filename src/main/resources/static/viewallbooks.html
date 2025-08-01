@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>View All Books</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      background: linear-gradient(90deg, #00f2fe, #4facfe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    #book-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* Two cards per row */
+      gap: 1.5rem;
+      width: 90%;
+      max-width: 900px;
+    }
+
+    .book-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 1rem;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      transition: background 0.3s ease, transform 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .book-card:hover {
+      background: rgba(0, 255, 255, 0.15);
+      transform: translateY(-5px);
+    }
+
+    .book-card h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .book-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .book-details p {
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .book-details strong {
+      color: #00f2fe;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>View All Books</h1>
+
+  <div id="book-list" class="book-grid"></div>
+
+  <script src="js/view-all.js"></script>
+
+</body>
+</html>

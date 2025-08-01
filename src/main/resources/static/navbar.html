@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Library System</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8f9fa;
+      padding: 1rem;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo-container img {
+      height: 40px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-links a {
+      padding: 0.5rem 0.75rem;
+      text-decoration: none;
+      color: #333;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: #007bff;
+      color: white;
+    }
+
+    .toggle-btn {
+      display: none;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    iframe {
+      width: 100%;
+      height: calc(100vh - 80px);
+      border: none;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+      }
+
+      nav.expanded .nav-links {
+        display: flex;
+        margin-top: 1rem;
+      }
+
+      .toggle-btn {
+        display: block;
+      }
+    }
+	.search-container {
+	      flex: 1;
+	      max-width: 300px;
+	      margin: 0 1rem;
+	      display: flex;
+	    }
+
+	    .search-container input {
+	      flex: 1;
+	      padding: 0.5rem;
+	      border: 1px solid #ccc;
+	      border-radius: 4px 0 0 4px;
+	      font-size: 1rem;
+	    }
+
+	    .search-container button {
+	      padding: 0.5rem 1rem;
+	      border: 1px solid #007bff;
+	      background: #007bff;
+	      color: white;
+	      border-radius: 0 4px 4px 0;
+	      cursor: pointer;
+	      transition: background 0.3s;
+	    }
+
+	    .search-container button:hover {
+	      background: #0056b3;
+	    }
+		.toggle-btn {
+		      display: none;
+		      font-size: 1.5rem;
+		      background: none;
+		      border: none;
+		      cursor: pointer;
+		    }
+
+		    iframe {
+		      width: 100%;
+		      height: calc(100vh - 80px);
+		      border: none;
+		    }
+
+		    @media (max-width: 768px) {
+		      .search-container {
+		        order: 2;
+		        width: 100%;
+		        margin: 0.5rem 0;
+		      }
+
+		      .nav-links {
+		        order: 3;
+		        flex-direction: column;
+		        width: 100%;
+		        display: none;
+		      }
+
+		      nav.expanded .nav-links {
+		        display: flex;
+		        margin-top: 0.5rem;
+		      }
+
+		      .toggle-btn {
+		        display: block;
+		        order: 1;
+		      }
+
+		      .search-container input,
+		      .search-container button {
+		        width: 100%;
+		        border-radius: 4px;
+		      }
+		    }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="logo-container">
+      <img src="https://img.freepik.com/free-vector/hand-drawn-flat-design-library-logo-template_23-2149342961.jpg" alt="Library Logo" />
+    </div>
+	<div class="search-container">
+	     <input type="text" id="searchInput" placeholder="Search books..." />
+	     <button type="button" onclick="searchBooks()">Go</button>
+	   </div>
+
+    <button class="toggle-btn" onclick="toggleNav()">☰</button>
+
+    <div class="nav-links">
+      <a href="home.html" class="active" onclick="loadPage(event, 'home.html')">Home</a>
+      <a href="addbook.html" onclick="loadPage(event, 'addbook.html')">AddBook</a>
+      <a href="viewallbooks.html" onclick="loadPage(event, 'viewallbooks.html')">ViewAllBooks</a>
+      <a href="viewbooksbyid.html" onclick="loadPage(event, 'viewbooksbyid.html')">ViewBookById</a>
+      <a href="update.html" onclick="loadPage(event, 'update.html')">UpdateBook</a>
+      <a href="delete.html" onclick="loadPage(event, 'delete.html')">DeleteBook</a>
+    </div>
+  </nav>
+
+  <iframe id="content-frame" src="home.html"></iframe>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navbar').classList.toggle('expanded');
+    }
+
+    function loadPage(event, page) {
+      event.preventDefault();
+      document.getElementById('content-frame').src = page;
+
+      // Update active class
+      document.querySelectorAll('.nav-links a').forEach(link => link.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

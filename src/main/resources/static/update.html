@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			Update Book
+		</title>
+	</head>
+	<style>
+		/* Use Flexbox to stack inputs vertically and center them */
+		.container {
+		  display: flex;
+		  flex-direction: column;
+		  align-items: center;       /* centers items horizontally */
+		  width: 100%;
+		  max-width: 450px;
+		  margin: 40px auto;
+		  background: #fff;
+		  padding: 30px;
+		  border-radius: 10px;
+		  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+		}
+
+		/* Style the heading */
+		.container h1 {
+		  font-size: 2rem;
+		  color: #333;
+		  margin-bottom: 20px;
+		}
+
+		/* Uniform styling for inputs */
+		.container input {
+		  width: 100%;
+		  padding: 12px;
+		  margin-bottom: 15px;
+		  font-size: 1rem;
+		  border: 1px solid #ccc;
+		  border-radius: 6px;
+		  transition: border-color 0.3s;
+		}
+
+		.container input:focus {
+		  border-color: #007bff;
+		  outline: none;
+		}
+
+		/* Styled update button */
+		.container button {
+		  width: 100%;
+		  padding: 14px;
+		  font-size: 1.1rem;
+		  font-weight: bold;
+		  color: #fff;
+		  background-color: rgb(255, 0, 128);
+		  border: none;
+		  border-radius: 6px;
+		  cursor: pointer;
+		  transition: background-color 0.3s;
+		}
+
+		.container button:hover {
+		  background-color: rgb(0, 255, 255);
+		}
+
+	</style>
+	<body>
+		
+		<div class="container">
+		    <h1>Update Book</h1>
+		    <input type="number" id="id" placeholder="Update Book ID"/>
+		    <input type="text" id="title" placeholder="Enter Book Title"/>
+		    <input type="text" id="author" placeholder="Enter Author Name"/>
+		    <input type="text" id="category" placeholder="Enter Category"/>
+		    <input type="text" id="available" placeholder="Is Available (true/false)"/>
+		    <button onclick="updateBook()">Update</button>
+		  </div>
+		<script src="js/update.js"></script>
+	</body>
+</html>
